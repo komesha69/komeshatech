@@ -1,73 +1,123 @@
-# Welcome to your Lovable project
+# Komesha Tech - Portfolio & Services Website
 
-## Project info
+A modern, responsive portfolio and services website for Komesha Tech, showcasing expertise in web development, software development, trading, and hosting solutions.
 
-**URL**: https://lovable.dev/projects/b45053c2-4671-4ee4-9eb7-779b412698bf
+## Project Overview
 
-## How can I edit this code?
+This is a professional portfolio website built with modern web technologies, featuring:
+- Hero section with call-to-action
+- Comprehensive service offerings (Web Development, Software Development, Trading Lab, Hosting)
+- Portfolio/Projects showcase
+- Skills and expertise display
+- Client testimonials
+- Contact form and lead generation
+- FAQ section
+- SEO optimized
+- Analytics integration
 
-There are several ways of editing your application.
+## Getting Started
 
-**Use Lovable**
+### Prerequisites
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/b45053c2-4671-4ee4-9eb7-779b412698bf) and start prompting.
+- Node.js (v16+) - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- npm or bun package manager
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+### Installation
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Step 1: Clone the repository
+git clone https://github.com/komesha69/komeshatech.git
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# Step 2: Navigate to the project directory
+cd komeshatech
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Step 3: Install dependencies
+npm install
+# or
+bun install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the development server
 npm run dev
+# or
+bun run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at `http://localhost:5173`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
+## Technologies
 
 This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- **Vite** - Fast build tool and dev server
+- **React** - UI library
+- **TypeScript** - Type-safe JavaScript
+- **Tailwind CSS** - Utility-first CSS framework
+- **shadcn-ui** - High-quality React components
+- **React Router** - Client-side routing
 
-## How can I deploy this project?
+## Project Structure
 
-Simply open [Lovable](https://lovable.dev/projects/b45053c2-4671-4ee4-9eb7-779b412698bf) and click on Share -> Publish.
+```
+src/
+├── components/        # Reusable React components
+│   ├── ui/           # shadcn-ui components
+│   ├── Navigation    # Navigation bar
+│   ├── Hero          # Hero section
+│   ├── About         # About section
+│   ├── Services      # Service offerings
+│   ├── Projects      # Portfolio projects
+│   ├── Testimonials  # Client testimonials
+│   └── ...
+├── pages/            # Page components
+├── hooks/            # Custom React hooks
+├── utils/            # Utility functions
+├── assets/           # Images and static files
+└── App.tsx           # Main app component
+```
 
-## Can I connect a custom domain to my Lovable project?
+## Available Scripts
 
-Yes, you can!
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Editing the Code
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+### Local Development
+
+Clone the repository and work locally with your preferred IDE:
+
+```sh
+git clone https://github.com/komesha69/komeshatech.git
+cd komeshatech
+npm install
+npm run dev
+```
+
+### GitHub Web Editor
+
+- Navigate to any file in the repository
+- Click the "Edit" button (pencil icon)
+- Make your changes and commit
+
+### GitHub Codespaces
+
+- Click "Code" button on the repository
+- Select "Codespaces" tab
+- Create a new Codespace
+- Edit files and push changes
+
+## Deployment
+
+Build the project for production:
+
+```sh
+npm run build
+```
+
+The optimized build will be in the `dist/` directory, ready to deploy to any static hosting service.
+
+## License
+
+All rights reserved © Komesha Tech
